@@ -1,0 +1,53 @@
+# ==========================================
+# 1. Environment & API Keys (CRITICAL FOR SECURITY)
+# ==========================================
+.env
+*.env
+.venv/
+venv/
+ENV/
+env/
+
+# ==========================================
+# 2. Project Temporary Uploads & Output Files
+# ==========================================
+# Prevents actual scanned user PDFs and images from polluting Git
+temp_files/
+*.pdf
+*.png
+*.jpg
+*.jpeg
+
+# ==========================================
+# 3. Model Weights & Cache Directories
+# ==========================================
+# Prevents large downloaded YOLO/PyTorch model files from being uploaded
+*.pt
+*.onnx
+*.engine
+.ultralytics/
+.easyocr/
+
+# ==========================================
+# 4. Python Runtime & Cache Files
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+
+# ==========================================
+# 5. IDE & OS Generated Files
+# ==========================================
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ==========================================
+# 6. Streamlit Local Config
+# ==========================================
+.streamlit/secrets.toml
